@@ -9,7 +9,7 @@ export function normalizeBucketPart(value: string): string {
     .toLowerCase()
     .trim()
     .replace(/\s+/g, " ")
-    .replace(/[^a-z0-9\s]/g, "")
+    .replace(/[^a-z0-9\s-]/g, "")
     .replace(/\s+/g, "-");
 }
 
